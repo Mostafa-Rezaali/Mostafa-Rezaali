@@ -44,5 +44,3 @@ Official academic website & publications: **[mostafa-rezaali.github.io](https://
 
 ### Education
 * **Ph.D. in Geography (Climate Sciences)** | University of Florida *(2022 – 2026)*
-* **M.Sc. in Civil and Environmental Engineering** | Qom University of Technology
-* **B.Sc. in Civil and Environmental Engineering** | Islamic Azad University
