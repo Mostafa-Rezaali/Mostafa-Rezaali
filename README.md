@@ -7,7 +7,7 @@
 ---
 
 ### About
-I am a Machine Learning Scientist at [PlanetteAI](https://www.planette.ai/) with a PhD in Geography (Climate Sciences) from the University of Florida. My research sits at the intersection of physical climate dynamics, subseasonal-to-seasonal (S2S) predictability, and machine learning—studying heatwave intensification, land-atmosphere feedbacks, and planetary teleconnections using physics-informed deep learning and spherical geospatial representations.
+I am a Machine Learning Scientist at [PlanetteAI](https://www.planette.ai/) with a PhD in Geography (Climate Sciences) from the University of Florida. My research sits at the intersection of physical climate dynamics, subseasonal-to-seasonal (S2S) predictability, and machine learning, studying heatwave intensification, land-atmosphere feedbacks, and planetary teleconnections using physics-informed deep learning and spherical geospatial representations.
 
 Official academic website & publications: **[mostafa-rezaali.github.io](https://mostafa-rezaali.github.io/)**
 
